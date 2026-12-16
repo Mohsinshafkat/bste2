@@ -1,5 +1,9 @@
 ﻿/* Generated from the supplied BSTE student record export. Do not edit manually. */
 window.STUDENT_RECORDS = [
+{ roll: "26062819", year: "2026", session: "July 2026 to August 2026", name: "SOHAIL LAKHANI", father: "ABDUL RAZZAK LAKHANI", reg: "BSTE/TL/ZA26062819", course: "OSD Zertifikat (A1)", total: "100", obt: "70", per: "70%", grade: "B" }, 
+{ roll: "201425", year: "2022", session: "2020 to 2022", name: "MUHAMMAD JUNAID", father: "MUHAMMAD FAYAZ", reg: "BSTE/DEN/201425", course: "DENTAL TECHNICIAN", total: "2000", obt: "1515", per: "75.75%", grade: "A" },
+{ roll: "201426", year: "2026", session: "2025 to 2026", name: "ISMAIL KHAN", father: "ASMAT ULLAH KHAN", reg: "BSTE/DIT/201426", course: "INFORMATION TECHNOLOGY (DIT)", total: "1400", obt: "1092", per: "78.00%", grade: "A" },
+
 { roll: "90450", year: "2025", name: "BILAL MALIK", father: "MUHAMMAD IQBAL", reg: "BSTE/TEC/90450", course: "DAE (TELECOMMUNICATION TECHNOLOGY)", total: "3200", obt: "1783", per: "55.72%", grade: "C" },
 { roll: "90451", year: "2025", name: "USMAN MALIK", father: "SHOUKAT ALI", reg: "BSTE/TEC/90451", course: "DIPLOMA IN DATABASE", total: "1000", obt: "757", per: "75.70%", grade: "A" },
 { roll: "90452", year: "2025", name: "RAZA NAWAZ", father: "MUHAMMAD IQBAL", reg: "BSTE/TEC/90452", course: "DAE (MECHANICAL)", total: "3450", obt: "2765", per: "80.14%", grade: "A+" },
