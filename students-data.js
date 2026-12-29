@@ -1,7 +1,7 @@
 ﻿/* Generated from the supplied BSTE student record export. Do not edit manually. */
 window.STUDENT_RECORDS = [
 { roll: "26062819", year: "2026", session: "July 2026 to August 2026", name: "SOHAIL LAKHANI", father: "ABDUL RAZZAK LAKHANI", reg: "BSTE/TL/ZA26062819", course: "OSD Zertifikat (A1)", total: "100", obt: "70", per: "70%", grade: "B" }, 
-{ roll: "201425", year: "2022", session: "2020 to 2022", name: "MUHAMMAD JUNAID", father: "MUHAMMAD FAYAZ", reg: "BSTE/DEN/201425", course: "DENTAL TECHNICIAN", total: "2000", obt: "1515", per: "75.75%", grade: "A" },
+{ roll: "201427", year: "2026", session: "2025 to 2026", name: "MUHAMMAD SAFEER", father: "MUHAMMAD TAJ", reg: "BSTE/DIS/201427", course: "DISPENSER", total: "1000", obt: "742", per: "74.20%", grade: "A" },
 { roll: "201426", year: "2026", session: "2025 to 2026", name: "ISMAIL KHAN", father: "ASMAT ULLAH KHAN", reg: "BSTE/DIT/201426", course: "INFORMATION TECHNOLOGY (DIT)", total: "1400", obt: "1092", per: "78.00%", grade: "A" },
 
 { roll: "90450", year: "2025", name: "BILAL MALIK", father: "MUHAMMAD IQBAL", reg: "BSTE/TEC/90450", course: "DAE (TELECOMMUNICATION TECHNOLOGY)", total: "3200", obt: "1783", per: "55.72%", grade: "C" },
